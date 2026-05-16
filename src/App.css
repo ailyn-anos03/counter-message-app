@@ -1,38 +1,68 @@
-.App {
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #dff6f5, #e9f7f6);
+  margin: 0;
+}
+
+.container {
   text-align: center;
+  margin-top: 60px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.card {
+  background: #ffffff;
+  padding: 22px;
+  margin: 20px auto;
+  width: 360px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  border-top: 4px solid #2ec4b6;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.counter {
+  font-size: 38px;
+  margin: 18px 0;
+  color: #2c3e50;
+  font-weight: 600;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.buttons button {
+  margin: 6px;
+  padding: 9px 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background: #2ec4b6;
   color: white;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.15s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.buttons button:hover {
+  background: #25a99c;
+  transform: translateY(-1px);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.goal {
+  color: #20a36a;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+input {
+  padding: 9px;
+  width: 80%;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: 1px solid #cfd8dc;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2ec4b6;
+}
+
+.display-message {
+  margin-top: 12px;
+  color: #5f6c7b;
 }
